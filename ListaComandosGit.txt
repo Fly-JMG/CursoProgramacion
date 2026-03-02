@@ -1,0 +1,146 @@
+==============================
+LISTA DE COMANDOS GIT COMENTADOS
+==============================
+
+1) CONFIGURACIÓN INICIAL
+------------------------------
+
+git config --global user.name "Tu Nombre"
+Define el nombre del autor de los commits.
+
+git config --global user.email "tu@email.com"
+Define el email del autor.
+
+git config --list
+Muestra toda la configuración activa.
+
+
+2) CREAR O CLONAR REPOSITORIO
+------------------------------
+
+git init
+Inicializa un repositorio en la carpeta actual (crea .git).
+
+git clone URL
+Clona un repositorio remoto.
+
+
+3) ESTADO Y SEGUIMIENTO
+------------------------------
+
+git status
+Muestra el estado actual del repositorio.
+
+git diff
+Muestra cambios no añadidos al staging.
+
+git diff --staged
+Muestra cambios ya añadidos al staging.
+
+
+4) AÑADIR Y CONFIRMAR CAMBIOS
+------------------------------
+
+git add archivo.txt
+Añade un archivo al staging.
+
+git add .
+Añade todos los cambios al staging.
+
+git commit -m "Mensaje"
+Crea un commit con mensaje.
+
+git commit -am "Mensaje"
+Añade y confirma archivos ya trackeados.
+
+
+5) HISTORIAL
+------------------------------
+
+git log
+Muestra historial completo.
+
+git log --oneline
+Historial resumido.
+
+git log --graph --oneline --all
+Vista gráfica de todas las ramas.
+
+
+6) RAMAS (BRANCHES)
+------------------------------
+
+git branch
+Lista ramas locales.
+
+git branch nombre-rama
+Crea nueva rama.
+
+git checkout nombre-rama
+Cambia a una rama.
+
+git checkout -b nombre-rama
+Crea y cambia en un solo paso.
+
+git switch nombre-rama
+Forma moderna de cambiar de rama.
+
+git merge nombre-rama
+Fusiona la rama indicada en la actual.
+
+git branch -d nombre-rama
+Borra rama local.
+
+
+7) TRABAJO CON REMOTO (GitHub)
+------------------------------
+
+git remote -v
+Muestra repositorios remotos vinculados.
+
+git remote add origin URL
+Vincula repositorio local con remoto.
+
+git push origin main
+Sube la rama main al remoto.
+
+git push -u origin main
+Sube y establece upstream.
+
+git pull
+Descarga y fusiona cambios del remoto.
+
+git fetch
+Descarga cambios sin fusionar.
+
+
+8) DESHACER CAMBIOS
+------------------------------
+
+git restore archivo.txt
+Descarta cambios no staged.
+
+git restore --staged archivo.txt
+Quita archivo del staging.
+
+git reset --soft HEAD~1
+Deshace último commit manteniendo cambios.
+
+git reset --hard HEAD~1
+Deshace commit y elimina cambios (PELIGROSO).
+
+
+9) OTROS COMANDOS ÚTILES
+------------------------------
+
+git stash
+Guarda cambios temporales.
+
+git stash pop
+Recupera cambios guardados.
+
+git tag v1.0
+Crea etiqueta.
+
+git rebase rama
+Reaplica commits encima de otra rama.

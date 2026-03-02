@@ -1,0 +1,91 @@
+COMANDOS BÁSICOS DE GIT (CON EXPLICACIÓN)
+
+INICIALIZACIÓN
+
+git init → Crea un nuevo repositorio Git en la carpeta actual.
+
+git clone → Descarga un repositorio remoto y crea una copia local.
+
+CONFIGURACIÓN
+
+git config –global user.name “Tu Nombre” → Define tu nombre para los
+commits.
+
+git config –global user.email “tu@email.com” → Define tu email para los
+commits.
+
+git config –get core.autocrlf → Muestra la configuración de conversión
+de saltos de línea.
+
+ESTADO Y CONSULTA
+
+git status → Muestra el estado actual del repositorio.
+
+git log → Muestra el historial completo de commits.
+
+git log –oneline → Muestra el historial resumido en una línea por
+commit.
+
+git log –graph –oneline –decorate –all → Muestra el historial en formato
+gráfico con ramas.
+
+git diff → Muestra los cambios aún no confirmados.
+
+AÑADIR Y CONFIRMAR CAMBIOS
+
+git add . → Añade todos los cambios al área de preparación (staging).
+
+git add → Añade un archivo específico al staging.
+
+git commit -m “mensaje” → Guarda los cambios preparados en el historial.
+
+git commit -am “mensaje” → Añade y confirma archivos ya versionados en
+un solo paso.
+
+git commit –amend -m “nuevo mensaje” → Modifica el último commit
+(mensaje o contenido).
+
+RESTORE Y LIMPIEZA
+
+git restore → Descarta cambios en un archivo.
+
+git restore –staged → Quita un archivo del staging.
+
+RAMAS
+
+git branch → Lista las ramas existentes.
+
+git branch → Crea una nueva rama.
+
+git checkout → Cambia a una rama existente.
+
+git checkout -b → Crea y cambia a una nueva rama.
+
+git switch → Cambia de rama (comando moderno alternativo a checkout).
+
+git merge → Fusiona una rama en la rama actual.
+
+ALIAS ÚTILES
+
+git config –global alias.tree “log –graph –oneline –decorate –all” →
+Crea el alias ‘tree’ para ver el historial en formato gráfico.
+
+REBASE
+
+git rebase -i HEAD~3 → Permite modificar los últimos 3 commits
+(reordenar, editar, renombrar).
+
+REMOTE (GITHUB)
+
+git remote add origin → Vincula el repositorio local con uno remoto.
+
+git push -u origin main → Sube la rama main al remoto y la deja
+vinculada.
+
+git push → Sube los commits al repositorio remoto.
+
+git pull → Descarga y fusiona cambios del repositorio remoto.
+
+COMANDO PERSONALIZADO
+
+git tree → Muestra el historial gráfico si creaste el alias.
